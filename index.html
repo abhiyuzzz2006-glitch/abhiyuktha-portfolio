@@ -4,105 +4,425 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Abhiyuktha M - BCA student, aspiring Data Analyst and technology enthusiast. Explore my skills and projects.">
 <title>Abhiyuktha M | Portfolio</title>
-<meta name="description" content="Official portfolio of Abhiyuktha M, BCA student and aspiring Data Analyst.">
+
 <style>
-*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
-body{font-family:Arial,sans-serif;background:#0b1120;color:#f1f5f9;line-height:1.7}
-header{position:sticky;top:0;background:#111c30;padding:18px 8%;display:flex;justify-content:space-between;align-items:center;z-index:10}
-.logo{color:#60a5fa;font-size:23px;font-weight:bold}
-nav a{color:white;text-decoration:none;margin-left:20px;font-size:14px}
-nav a:hover{color:#60a5fa}
-section{padding:85px 10%;scroll-margin-top:65px}
-.hero{min-height:85vh;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;background:linear-gradient(120deg,#0b1120,#142747)}
-.tag{color:#60a5fa;font-weight:bold}
-h1{font-size:clamp(40px,7vw,65px);line-height:1.2;margin:15px 0}
-h2{font-size:32px;margin-bottom:22px;color:#60a5fa}
-p{color:#bdc9d9;max-width:750px}
-.btn{display:inline-block;background:#3b82f6;color:white;padding:12px 24px;border-radius:7px;text-decoration:none;margin-top:25px}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:25px}
-.card{background:#152238;padding:23px;border:1px solid #263c5c;border-radius:12px}
-.card h3{color:#93c5fd;margin-bottom:10px}
-.skills span{display:inline-block;background:#1e3352;color:#bfdbfe;padding:9px 15px;border-radius:20px;margin:6px}
-footer{text-align:center;padding:30px;background:#111c30;color:#94a3b8}
-a{color:#93c5fd}
-@media(max-width:650px){header{flex-direction:column;gap:12px}nav a{margin:6px;font-size:12px}section{padding:65px 7%}}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #080e1c;
+    color: #f8fafc;
+    line-height: 1.7;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(8,14,28,0.95);
+    backdrop-filter: blur(12px);
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #1e293b;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 800;
+    color: #60a5fa;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+nav a {
+    color: #cbd5e1;
+    text-decoration: none;
+    font-size: 14px;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #60a5fa;
+}
+
+.hero {
+    min-height: 88vh;
+    padding: 100px 10%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background:
+    radial-gradient(ellipse at 85% 30%, #183c70 0%, transparent 45%),
+    #080e1c;
+}
+
+.tag {
+    color: #60a5fa;
+    letter-spacing: 4px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 7vw, 75px);
+    line-height: 1.15;
+    margin: 22px 0;
+}
+
+.hero h1 span {
+    color: #60a5fa;
+}
+
+.hero h3 {
+    font-size: 23px;
+    color: #cbd5e1;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    max-width: 600px;
+    color: #94a3b8;
+    font-size: 17px;
+}
+
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: #3b82f6;
+    color: white;
+    padding: 13px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: #2563eb;
+    transform: translateY(-3px);
+}
+
+.btn-outline {
+    background: transparent;
+    border: 1px solid #60a5fa;
+    color: #60a5fa;
+}
+
+.btn-outline:hover {
+    background: #172c4a;
+}
+
+section {
+    padding: 85px 10%;
+    scroll-margin-top: 65px;
+}
+
+.section-title {
+    font-size: 35px;
+    margin-bottom: 12px;
+}
+
+.section-title span {
+    color: #60a5fa;
+}
+
+.section-subtitle {
+    color: #94a3b8;
+    margin-bottom: 35px;
+}
+
+.about-text {
+    max-width: 850px;
+    color: #cbd5e1;
+    font-size: 17px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 22px;
+    margin-top: 30px;
+}
+
+.card {
+    background: linear-gradient(145deg, #14233b, #101a2c);
+    border: 1px solid #263c5c;
+    padding: 28px;
+    border-radius: 15px;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    border-color: #60a5fa;
+}
+
+.card h3 {
+    color: #93c5fd;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #aab8ca;
+    font-size: 15px;
+}
+
+.icon {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 13px;
+}
+
+.skills span {
+    padding: 11px 20px;
+    background: #172c4a;
+    color: #bfdbfe;
+    border: 1px solid #294a72;
+    border-radius: 30px;
+    transition: .3s;
+}
+
+.skills span:hover {
+    background: #2563eb;
+    color: white;
+}
+
+.project-link {
+    display: inline-block;
+    margin-top: 17px;
+    color: #60a5fa;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.contact-box {
+    background: linear-gradient(135deg, #142d50, #101a2c);
+    border: 1px solid #294a72;
+    padding: 35px;
+    border-radius: 15px;
+}
+
+footer {
+    padding: 30px;
+    text-align: center;
+    background: #101a2c;
+    color: #94a3b8;
+    border-top: 1px solid #263c5c;
+}
+
+footer span {
+    color: #60a5fa;
+}
+
+@media(max-width:650px) {
+    header {
+        flex-direction: column;
+        gap: 13px;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .hero {
+        min-height: 75vh;
+        padding: 80px 7%;
+    }
+
+    section {
+        padding: 65px 7%;
+    }
+}
 </style>
 </head>
+
 <body>
+
 <header>
-<div class="logo">Abhiyuktha.</div>
-<nav>
-<a href="#home">Home</a>
-<a href="#about">About</a>
-<a href="#education">Education</a>
-<a href="#skills">Skills</a>
-<a href="#projects">Projects</a>
-<a href="#contact">Contact</a>
-</nav>
+    <div class="logo">Abhiyuktha.</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
 </header>
 
 <section class="hero" id="home">
-<span class="tag">WELCOME TO MY PORTFOLIO</span>
-<h1>Hi, I'm <span style="color:#60a5fa">Abhiyuktha M</span></h1>
-<h3>BCA Student | Aspiring Data Analyst</h3>
-<p>Passionate about technology, data analytics and building meaningful digital solutions.</p>
-<a class="btn" href="#about">Explore My Portfolio →</a>
+    <span class="tag">WELCOME TO MY PORTFOLIO</span>
+
+    <h1>Hi, I'm <span>Abhiyuktha M</span></h1>
+
+    <h3>BCA Student | Aspiring Data Analyst</h3>
+
+    <p>
+        Exploring technology, discovering insights through data
+        and building meaningful digital solutions.
+        Welcome to my professional portfolio.
+    </p>
+
+    <div class="buttons">
+        <a href="#projects" class="btn">Explore My Work →</a>
+        <a href="#contact" class="btn btn-outline">Contact Me</a>
+    </div>
 </section>
 
 <section id="about">
-<h2>About Me</h2>
-<p>Hello! I'm Abhiyuktha M, a Bachelor of Computer Applications student at Srinivas University. I am interested in Data Analytics, Artificial Intelligence and Cloud Computing. I enjoy learning new technologies and developing practical projects.</p>
+    <h2 class="section-title">About <span>Me</span></h2>
+    <p class="section-subtitle">Get to know me</p>
+
+    <p class="about-text">
+        Hello! I'm Abhiyuktha M, a Bachelor of Computer
+        Applications student at Srinivas University.
+        I have a strong interest in Data Analytics,
+        Artificial Intelligence and Cloud Computing.
+
+        I enjoy exploring new technologies, improving
+        my technical skills and developing practical
+        projects that solve real-world problems.
+    </p>
 </section>
 
 <section id="education">
-<h2>Education</h2>
-<div class="cards">
-<div class="card">
-<h3>Bachelor of Computer Applications</h3>
-<p>Srinivas University</p>
-<p>Expected Graduation: 2027</p>
-<p>4th Semester CGPA: 8.21</p>
-</div>
-</div>
+    <h2 class="section-title">My <span>Education</span></h2>
+    <p class="section-subtitle">My academic journey</p>
+
+    <div class="cards">
+        <div class="card">
+            <div class="icon">🎓</div>
+            <h3>Bachelor of Computer Applications</h3>
+            <p>Srinivas University</p>
+            <p>Expected Graduation: 2027</p>
+            <p>4th Semester CGPA: 8.21</p>
+        </div>
+    </div>
 </section>
 
 <section id="skills">
-<h2>Technical Skills</h2>
-<div class="skills">
-<span>Python</span><span>SQL / MySQL</span>
-<span>JavaScript</span><span>HTML</span>
-<span>CSS</span><span>PHP</span>
-<span>Java</span><span>Data Analytics (Learning)</span>
-</div>
+    <h2 class="section-title">Technical <span>Skills</span></h2>
+    <p class="section-subtitle">Technologies I work with and learn</p>
+
+    <div class="skills">
+        <span>Python</span>
+        <span>SQL / MySQL</span>
+        <span>JavaScript</span>
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>PHP</span>
+        <span>Java</span>
+        <span>Data Analytics - Learning</span>
+    </div>
 </section>
 
 <section id="projects">
-<h2>My Projects</h2>
-<div class="cards">
-<div class="card">
-<h3>AI Resume Analyzer</h3>
-<p>A web application that analyzes resumes and compares skills with job descriptions.</p>
-</div>
-<div class="card">
-<h3>College Event Management System</h3>
-<p>A web-based project designed to manage college events and information.</p>
-</div>
-<div class="card">
-<h3>Personal Portfolio</h3>
-<p>My professional website showcasing my education, skills and projects.</p>
-</div>
-</div>
+    <h2 class="section-title">My <span>Projects</span></h2>
+    <p class="section-subtitle">Some of my academic and personal work</p>
+
+    <div class="cards">
+
+        <div class="card">
+            <div class="icon">🤖</div>
+            <h3>AI Resume Analyzer</h3>
+            <p>
+                A web application that analyzes resumes
+                and compares candidate skills with job
+                descriptions to calculate a matching score.
+            </p>
+            <a class="project-link"
+               href="https://github.com/abhiyuzzz2006-glitch">
+               View GitHub →
+            </a>
+        </div>
+
+        <div class="card">
+            <div class="icon">📅</div>
+            <h3>College Event Management</h3>
+            <p>
+                A web-based academic project designed
+                to organize and manage college event
+                information.
+            </p>
+            <a class="project-link"
+               href="https://github.com/abhiyuzzz2006-glitch">
+               View GitHub →
+            </a>
+        </div>
+
+        <div class="card">
+            <div class="icon">💻</div>
+            <h3>Personal Portfolio</h3>
+            <p>
+                My personal website showcasing my
+                education, technical skills, projects
+                and professional journey.
+            </p>
+            <a class="project-link"
+               href="https://github.com/abhiyuzzz2006-glitch/abhiyuktha-portfolio">
+               View Source →
+            </a>
+        </div>
+
+    </div>
 </section>
 
 <section id="contact">
-<h2>Contact Me</h2>
-<p>I'm interested in learning opportunities, internships and connecting with professionals.</p>
-<p style="margin-top:15px">GitHub: <a href="https://github.com/abhiyuzzz2006-glitch" target="_blank">View my GitHub</a></p>
+    <h2 class="section-title">Get In <span>Touch</span></h2>
+    <p class="section-subtitle">
+        Let's connect and explore opportunities.
+    </p>
+
+    <div class="contact-box">
+        <h3>Let's Connect!</h3>
+        <p>
+            I'm interested in internships, learning
+            opportunities and connecting with technology
+            professionals.
+        </p>
+
+        <p style="margin-top:15px">
+            GitHub:
+            <a href="https://github.com/abhiyuzzz2006-glitch">
+                abhiyuzzz2006-glitch
+            </a>
+        </p>
+    </div>
 </section>
 
 <footer>
-<p>© 2026 Abhiyuktha M. All Rights Reserved.</p>
+    © 2026 <span>Abhiyuktha M</span>. All Rights Reserved.
 </footer>
+
 </body>
 </html>
